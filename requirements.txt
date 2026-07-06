@@ -1,0 +1,6 @@
+﻿yfinance
+openpyxl
+pandas
+tqdm
+requests
+pyinstaller

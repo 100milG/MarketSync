@@ -1,0 +1,1 @@
+﻿"""StockUpdater package."""

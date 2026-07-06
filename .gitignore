@@ -1,0 +1,22 @@
+# Ignore generated files and local runtime data
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+build/
+build-fixed/
+dist/
+dist-fixed/
+artifacts/
+release-package/
+data/
+
+logs/
+backups/
+
+Updated_*.xlsx
+failed_tickers.xlsx
+Satyen Stock Updater Release.zip
+.~lock*
+*.tmp
